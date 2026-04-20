@@ -10,9 +10,6 @@ from solutions import (
     tinh_tong_giai_thua,
 )
 
-# ============================================================
-# ISSUE 2: Test cases cho dữ liệu KHÔNG HỢP LỆ / BIÊN / NGOẠI LỆ
-# ============================================================
 
 class TestBai1ChuViKhongHopLe(unittest.TestCase):
     """Bài 1 - Chu vi - Không hợp lệ / Biên / Ngoại lệ"""
