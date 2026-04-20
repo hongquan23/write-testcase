@@ -11,9 +11,7 @@ from solutions import (
     tinh_tong_giai_thua,
 )
 
-# ============================================================
-# ISSUE 1: Test cases cho dữ liệu HỢP LỆ
-# ============================================================
+
 
 class TestBai1ChuViHopLe(unittest.TestCase):
     """Bài 1 - Chu vi hình chữ nhật - Dữ liệu hợp lệ"""
